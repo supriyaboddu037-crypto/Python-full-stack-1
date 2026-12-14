@@ -1,2 +1,2 @@
-s1="welcome to python programming")
+s1=("welcome to python programming")
 print(s1)
